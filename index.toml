@@ -195,6 +195,11 @@ hash = "9473554d1bd68148f23f4f0f09023cd44a85eed6b639c812eab7759110ac1e81"
 metafile = true
 
 [[files]]
+file = "mods/enchants-plus.pw.toml"
+hash = "1f5c2553d2d334bdc481f5105a68bff43e53bb2a97d163c5d9ae1fa102c18d3e"
+metafile = true
+
+[[files]]
 file = "mods/entity-model-features.pw.toml"
 hash = "fe1ea345a6ad680c070f4c3e67d070d1751da45f578af22613a4e6ae0586120c"
 metafile = true
@@ -712,11 +717,6 @@ metafile = true
 [[files]]
 file = "mods/universal-graves.pw.toml"
 hash = "1d35cd67870d906d66d40bae2be65b2ba7275f4fac2bdaef2e603987767b5f7d"
-metafile = true
-
-[[files]]
-file = "mods/vanillaenchants.pw.toml"
-hash = "6460a7c743ac14d159672c9aac1664de46e5b90fb7a56f3b2d0efd89465953b9"
 metafile = true
 
 [[files]]
