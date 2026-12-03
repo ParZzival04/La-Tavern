@@ -1,0 +1,13 @@
+name = "VanillaEnchants"
+filename = "vanillaenchants-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Xnu76NZu/versions/nDyoc3tF/vanillaenchants-1.0.0.jar"
+hash-format = "sha512"
+hash = "67a0f246c49969cd8f02fa52c542554a12be9eb9ae8d8059346024777343c0fbd3466f4a4cc8fd630bdf4f14e96cbe3d139b47dccd4e02b6650700397411ed32"
+
+[update]
+[update.modrinth]
+mod-id = "Xnu76NZu"
+version = "nDyoc3tF"
